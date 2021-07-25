@@ -86,4 +86,4 @@ To begin, lets consider an input image 1 and the top 5 channel excitation in lay
 
 Input Image: ![1](https://user-images.githubusercontent.com/29046579/126890075-4205a63a-f7c6-42a6-a9bb-26830d6b4590.jpg)
 
-output image: ![collages_feature_visualize](https://user-images.githubusercontent.com/29046579/126890379-25f36646-aac2-4e8c-a417-14d97fe498d7.jpg)
+output image: <img src="https://user-images.githubusercontent.com/29046579/126890379-25f36646-aac2-4e8c-a417-14d97fe498d7.jpg", width="56", height="56">
