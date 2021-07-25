@@ -158,7 +158,7 @@ Output image: <img src="https://user-images.githubusercontent.com/29046579/12689
 
 Bar graph: ![mean_activation_bar](https://user-images.githubusercontent.com/29046579/126894099-b8dbf498-4e50-4d70-afd0-92d355d305fb.jpg)
 
-The input image is 4. But, even for humans this might be little confusing to guess this image. In deep learning, it is okay to have this kind of failures since such images are harder for humans too. The model classifies a number as 6 if most part of high pixel positions matches the parabolic curve similar to the once seen in the above output image. Because of this perfect match, the above input image is classified as 6 instead of 4.
+The input image is 4. But, even for humans this might be little confusing to guess this image. In deep learning, it is okay to have this kind of failures since such images are harder for humans too. The model classifies a number as 6 if most part of high pixel positions matches the parabolic curve similar to the one seen in the above output image. Because of this perfect match, the above input image is classified as 6 instead of 4.
 
 Finally, before reaching the conclusion part, lets have a look at an 8 which got classified as 9.
 
