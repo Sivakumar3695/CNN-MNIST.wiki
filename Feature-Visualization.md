@@ -20,8 +20,30 @@ This could be the next big question!! For given neuron/channel/layer, feature vi
 1. The first step is to generate a random image and feed it to the model.
 2. The activation output of all neurons in the particular channel will be considered as error of all those units in the back-propagation.
 3. The final step is to proceed with the back-propagation till the input layer. Usually, we will ignore the error of the input units but in feature visualization, we will update the input units based on the errors of it.
+
 After repeating the above steps for few iterations, we can see an image that contains few properties of any of the output images.
 
 # Feature visualization in this project:
+All the feature visulization image shown here are for the model **C(16,3)-P2-C(32,3)-P2-C(64,3)-P2-FC512-FC10**
 ## Feature visualization - Layer and channel wise:
+Layer-1 and Channel-2:
+![feature_visualize_100](https://user-images.githubusercontent.com/29046579/126887956-4450d940-9163-4911-918b-a466642a4737.png)
+
+Layer-1 and Channel-3:
+![feature_visualize_100](https://user-images.githubusercontent.com/29046579/126887974-33067ff4-c6a0-4aa1-85c7-2a3952b6477d.png)
+
+Layer-2 and Channel-9:
+![feature_visualize_100](https://user-images.githubusercontent.com/29046579/126888000-0bf5d890-2753-48ca-956b-a4ed9e20163f.png)
+
+Layer-3 and Channel-9:
+![feature_visualize_100](https://user-images.githubusercontent.com/29046579/126888007-11dcc184-180e-461b-86b8-01058a80f49b.png)
+
+Layer-3 and channel-12:
+![feature_visualize_100](https://user-images.githubusercontent.com/29046579/126888022-058c4071-5256-41fe-9186-c722346451d2.png)
+
+Layer-4 and channel-14:
+![feature_visualize_100](https://user-images.githubusercontent.com/29046579/126888033-6c3071d6-e00f-4023-8624-9a4f8c2e2fdb.png)
+
+Layer-6 and channel-60:
+![feature_visualize_100](https://user-images.githubusercontent.com/29046579/126888067-7736372f-5089-4bd8-8fba-1d584d0be5ad.png)
 
