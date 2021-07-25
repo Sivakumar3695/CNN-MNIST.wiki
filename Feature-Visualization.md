@@ -47,7 +47,7 @@ Layer-4, channel-14:
 Layer-6, channel-60:
 ![feature_visualize_100](https://user-images.githubusercontent.com/29046579/126888067-7736372f-5089-4bd8-8fba-1d584d0be5ad.png)
 
-For MNIST dataset, layer in between input and output layers are not highly interpretable. However, the following feature visualized images of final or ouptu layer would help us in understanding the system expectations for digit recognition.
+For MNIST dataset, layer in between input and output layers are not highly interpretable. However, the following feature visualized images of final or output layer would help us in understanding the system expectations for digit recognition.
 Layer-8, Channel-0:(Digit:0)
 ![feature_visualize_100](https://user-images.githubusercontent.com/29046579/126889235-23fc15d3-3759-4bcb-8a4d-891cae9974d1.png) 
 
@@ -86,4 +86,4 @@ To begin, lets consider an input image 1 and the top 5 channel excitation in lay
 
 Input Image: ![1](https://user-images.githubusercontent.com/29046579/126890075-4205a63a-f7c6-42a6-a9bb-26830d6b4590.jpg)
 
-output image:
+output image: ![collages_feature_visualize](https://user-images.githubusercontent.com/29046579/126890379-25f36646-aac2-4e8c-a417-14d97fe498d7.jpg)
