@@ -166,8 +166,8 @@ Input image: ![input](https://user-images.githubusercontent.com/29046579/1268943
 
 Output image: <img src="https://user-images.githubusercontent.com/29046579/126896128-884e0e3c-939e-4392-97bb-3022f278d92d.jpg" width="280" height="56">
 
+Bar graph:  ![mean_activation_bar](https://user-images.githubusercontent.com/29046579/126894418-17d9b10e-a224-4d60-9fd8-d78084200c46.jpg)
+
 The upper part of the digit-8 provided in the input image matched well with model expectations for digit-9 than the model expectations for digit-8. The system looks for the upper part of the digit-8 slightly above the position at which the upper part of input 8 can be seen. A plausible interpretation of this could be because of the very slight lower part of input digit-8 that might have caused the centre of mass to be above the correct / expected value. This might have moved the position of 8 slightly lower than its actual position.
 
 To conclude, without feature visualization, one might be left with no clue as to why all these predictions went wrong. It helps us in making a deep learning model to be interpreted by humans and provides us an idea of how the model predicts something that is is trained for.
-
-Bar graph:  ![mean_activation_bar](https://user-images.githubusercontent.com/29046579/126894418-17d9b10e-a224-4d60-9fd8-d78084200c46.jpg)
