@@ -26,24 +26,60 @@ After repeating the above steps for few iterations, we can see an image that con
 # Feature visualization in this project:
 All the feature visulization image shown here are for the model **C(16,3)-P2-C(32,3)-P2-C(64,3)-P2-FC512-FC10**
 ## Feature visualization - Layer and channel wise:
-Layer-1 and Channel-2:
+Layer-1, Channel-2:
 ![feature_visualize_100](https://user-images.githubusercontent.com/29046579/126887956-4450d940-9163-4911-918b-a466642a4737.png)
 
-Layer-1 and Channel-3:
+Layer-1, Channel-3:
 ![feature_visualize_100](https://user-images.githubusercontent.com/29046579/126887974-33067ff4-c6a0-4aa1-85c7-2a3952b6477d.png)
 
-Layer-2 and Channel-9:
+Layer-2, Channel-9:
 ![feature_visualize_100](https://user-images.githubusercontent.com/29046579/126888000-0bf5d890-2753-48ca-956b-a4ed9e20163f.png)
 
-Layer-3 and Channel-9:
+Layer-3, Channel-9:
 ![feature_visualize_100](https://user-images.githubusercontent.com/29046579/126888007-11dcc184-180e-461b-86b8-01058a80f49b.png)
 
-Layer-3 and channel-12:
+Layer-3, channel-12:
 ![feature_visualize_100](https://user-images.githubusercontent.com/29046579/126888022-058c4071-5256-41fe-9186-c722346451d2.png)
 
-Layer-4 and channel-14:
+Layer-4, channel-14:
 ![feature_visualize_100](https://user-images.githubusercontent.com/29046579/126888033-6c3071d6-e00f-4023-8624-9a4f8c2e2fdb.png)
 
-Layer-6 and channel-60:
+Layer-6, channel-60:
 ![feature_visualize_100](https://user-images.githubusercontent.com/29046579/126888067-7736372f-5089-4bd8-8fba-1d584d0be5ad.png)
+
+For MNIST dataset, layer in between input and output layers are not highly interpretable. However, the following feature visualized images of final or ouptu layer would help us in understanding the system expectations for digit recognition.
+Layer-8, Channel-0:(Digit:0)
+![feature_visualize_100](https://user-images.githubusercontent.com/29046579/126889235-23fc15d3-3759-4bcb-8a4d-891cae9974d1.png) 
+
+Layer-8, Channel-1:(Digit:1)
+![feature_visualize_100](https://user-images.githubusercontent.com/29046579/126889287-a49d490b-6f64-4417-ae53-96fd57cb4570.png)
+
+Layer-8, Channel-2:(Digit:2)
+![feature_visualize_100](https://user-images.githubusercontent.com/29046579/126889331-282e2db1-40e8-41b2-8ca5-bf29925d7d2b.png)
+
+Layer-8, Channel-3:(Digit:3)
+![feature_visualize_100](https://user-images.githubusercontent.com/29046579/126889357-100fd3b5-ff8e-4b5a-9028-4f0342e71865.png)
+
+Layer-8, Channel-4:(Digit:4)
+![feature_visualize_100](https://user-images.githubusercontent.com/29046579/126889383-6f5252fc-d331-43fc-911a-3f92d336bb87.png)
+
+Layer-8, Channel-5:(Digit:5)
+![feature_visualize_100](https://user-images.githubusercontent.com/29046579/126889436-a51b08fe-6652-4bf7-acd5-b76621e0df25.png)
+
+Layer-8, Channel-6:(Digit:6)
+![feature_visualize_100](https://user-images.githubusercontent.com/29046579/126889465-d1db8cbd-26f7-475f-b0c9-a33224f6cb97.png)
+
+Layer-8, Channel-7:(Digit:7)
+![feature_visualize_100](https://user-images.githubusercontent.com/29046579/126889530-49c81622-7e4e-4c9f-9385-d59b41565342.png)
+
+Layer-8, Channel-8:(Digit:8)
+![feature_visualize_100](https://user-images.githubusercontent.com/29046579/126889577-2bfe1379-5df5-45db-ac99-a9286c03fea5.png)
+
+Layer-8, Channel-9:(Digit:9)
+
+It can be clearly seen from all the above images that the model expects certain crucial parts of a digit to make the prediction. All these images are generated from the scratch without any given input image. If an input image's high pixel values doesn't align well with high pixel positions of the feature visualized images, there is a chance for incorrect model prediction. This can be clearly understood in the next part (Feature Visualization with input image)
+
+# Feature Visualization with input image
+
+
 
