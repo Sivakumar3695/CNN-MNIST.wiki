@@ -46,7 +46,7 @@ Layer-4, channel-14:
 Layer-6, channel-60:
 ![feature_visualize_100](https://user-images.githubusercontent.com/29046579/126888067-7736372f-5089-4bd8-8fba-1d584d0be5ad.png)
 
-For MNIST dataset, layer in between input and output layers are not highly interpretable. However, the following feature visualized images of final or output layer would help us in understanding the system expectations for digit recognition.
+For the MNIST dataset, the layer in between input and output layers are not highly interpretable. However, the following feature visualized images of the final or output layer would help us in understanding the system expectations for digit recognition.
 
 Layer-8, Channel-0:(Digit:0)
 ![feature_visualize_100](https://user-images.githubusercontent.com/29046579/126889235-23fc15d3-3759-4bcb-8a4d-891cae9974d1.png) 
@@ -78,27 +78,27 @@ Layer-8, Channel-8:(Digit:8)
 Layer-8, Channel-9:(Digit:9)
 ![feature_visualize_100](https://user-images.githubusercontent.com/29046579/126889871-645d9fff-3ee9-4574-b982-67b01eb873af.png)
 
-It can be clearly seen from all the above images that the model expects certain crucial parts of a digit to make the pre4diction. All these images are generated from the scratch without any given input image. If an input image's high pixel values doesn't align well with high pixel positions of the feature visualized images, there is a chance for incorrect model prediction. This can be clearly understood in the next part (Feature Visualization with input image)
+It can be clearly seen from all the above images that the model expects certain crucial parts of a digit to make the prediction. All these images are generated from the scratch without any given input image. If an input image's high pixel values don't align well with high pixel positions of the feature visualized images, there is a chance for incorrect model prediction. This can be clearly understood in the next part (Feature Visualization with input image)
 
 # Feature Visualization with input image
-Feature visualization for a CNN model trained for MNIST dataset might not be very much helpful as the dataset images will contain only two colors -black and white. Hence, the feature visualizing images will only contain these two colors with possible interpretation on;y based on the position of high pixel values. But, to certain extent, insight can be gained from these experiments and it will definitely provide a basic idea about feature visualization and its importance in deep learning image recognition.
-To begin, lets consider an input image 1 and the top 5 channel excitation in layer 8.
+Feature visualization for a CNN model trained for the MNIST dataset might not be very much helpful as the dataset images will contain only two colours -black and white. Hence, the feature visualizing images will only contain these two colours with possible interpretation only based on the position of high pixel values. But, to a certain extent, insight can be gained from these experiments and it will provide a basic idea about feature visualization and its importance in deep learning image recognition.
+To begin, let's consider an input image-1 and the top 5 channel excitation in layer 8.
 
 Input Image: ![1](https://user-images.githubusercontent.com/29046579/126890075-4205a63a-f7c6-42a6-a9bb-26830d6b4590.jpg)
 
 output image: <img src="https://user-images.githubusercontent.com/29046579/126890379-25f36646-aac2-4e8c-a417-14d97fe498d7.jpg" width="280" height="56">
 
-Based on the above input and output, one can say that the system expects a thick vertical line at the centre to predict a given image as '1' and for the given input, the most part of high input pixel positions are well aligned with the expected high pixel positions of digit 1 as per feature visualizing image. 
+Based on the above input and output, one can say that the system expects a thick vertical line at the centre to predict a given image as '1' and for the given input, the most part of high input pixel positions are well aligned with the expected high pixel positions of digit 1 as per feature visualizing image.  
 
 To have a good outcome, the following two things are important:
 1. high input pixel position must be well-aligned with expected high pixel positions
 2. high input pixel positions must not be aligned with expected low pixel positions
 
 The above two things are highly true for input digit-1 and the feature visualizing image of digit-1 and mostly false for input digit-1 and other feature visualizing images.
-The output also contains a bar graph depicting the mean activation values of units/channels in the given layer. The value will be high in bar graph only when the above two points are highly satisfied. Sample bar chart for the above example is given as below:
+The output also contains a bar graph depicting the mean activation values of units/channels in the given layer. The value will be high in the bar graph only when the above two points are highly satisfied. Sample bar chart for the above example is given as below:
 ![mean_activation_bar](https://user-images.githubusercontent.com/29046579/126891064-f60ed0bd-04e2-4f92-bd9f-8c948ff0e562.jpg)
 
-Similar result can be observed for all other digits. Few samples are given below:
+A similar result can be observed for all other digits. Few samples are given below:
 
 Input image: ![input](https://user-images.githubusercontent.com/29046579/126891204-c2d628a9-f4f6-43a7-aa97-e4bbc774f4bf.jpg)
 
@@ -167,6 +167,6 @@ Output image: <img src="https://user-images.githubusercontent.com/29046579/12689
 
 Bar graph:  ![mean_activation_bar](https://user-images.githubusercontent.com/29046579/126894418-17d9b10e-a224-4d60-9fd8-d78084200c46.jpg)
 
-The upper part of the digit-8 provided in the input image matched well with model expectations for digit-9 than the model expectations for digit-8. The system looks for the upper part of the digit-8 slightly above the position at which the upper part of input 8 can be seen. A plausible interpretation of this could be because of the very slight lower part of input digit-8 that might have caused the centre of mass to be above the correct / expected value. This might have moved the position of 8 slightly lower than its actual position.
+The upper part of the digit-8 provided in the input image matched well with model expectations for digit-9 than the model expectations for digit-8. The system looks for the upper part of the digit-8 slightly above the position at which the upper part of input 8 can be seen. A plausible interpretation of this could be because of the very slight lower part of input digit-8 that might have caused the centre of mass to be above the correct/expected value. This might have moved the position of 8 slightly lower than its actual position.
 
-To conclude, without feature visualization, one might be left with no clue as to why all these predictions went wrong. It helps us in making a deep learning model to be interpreted by humans and provides us an idea of how the model predicts something that it is trained for.
+To conclude, without feature visualization, one might be left with no clue as to why all these predictions went wrong. It helps us in making a deep learning model to be interpreted by humans and provides us with an idea of how the model predicts something that it is trained for.
